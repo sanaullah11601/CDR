@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CDR Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📱 CDR Management System</h1>
+            <p>Telecom Network Call Data Records Upload & Management</p>
+        </header>
+
+        <nav class="navbar">
+            <div class="nav-content">
+                <div class="logo">CDR System</div>
+                <ul class="nav-links">
+                    <li><a href="/" class="active">Home</a></li>
+                    <li><a href="/jazz">Jazz</a></li>
+                    <li><a href="/telenor">Telenor</a></li>
+                    <li><a href="/zong">Zong</a></li>
+                    <li><a href="/ufone">Ufone</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <section class="networks-grid">
+                <h2>Select Network</h2>
+                <div class="grid">
+                    <div class="network-card jazz-card">
+                        <div class="card-icon">📲</div>
+                        <h3>Jazz</h3>
+                        <p>Upload and manage Jazz network CDR data</p>
+                        <a href="/jazz" class="btn btn-primary">Go to Jazz</a>
+                    </div>
+
+                    <div class="network-card telenor-card">
+                        <div class="card-icon">📱</div>
+                        <h3>Telenor</h3>
+                        <p>Upload and manage Telenor network CDR data</p>
+                        <a href="/telenor" class="btn btn-primary">Go to Telenor</a>
+                    </div>
+
+                    <div class="network-card zong-card">
+                        <div class="card-icon">☎️</div>
+                        <h3>Zong</h3>
+                        <p>Upload and manage Zong network CDR data</p>
+                        <a href="/zong" class="btn btn-primary">Go to Zong</a>
+                    </div>
+
+                    <div class="network-card ufone-card">
+                        <div class="card-icon">📞</div>
+                        <h3>Ufone</h3>
+                        <p>Upload and manage Ufone network CDR data</p>
+                        <a href="/ufone" class="btn btn-primary">Go to Ufone</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="info-section">
+                <h2>About This System</h2>
+                <div class="info-content">
+                    <div class="info-box">
+                        <h4>📤 File Upload</h4>
+                        <p>Upload CSV or Excel files (.csv, .xlsx, .xls) containing CDR data for each network.</p>
+                    </div>
+                    <div class="info-box">
+                        <h4>📊 Data Storage</h4>
+                        <p>Data is automatically parsed and stored in the appropriate database table.</p>
+                    </div>
+                    <div class="info-box">
+                        <h4>📋 Data Display</h4>
+                        <p>View all uploaded records in a formatted table below the upload form.</p>
+                    </div>
+                    <div class="info-box">
+                        <h4>🔄 Easy Management</h4>
+                        <p>Manage data for each network separately with dedicated pages.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 CDR Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>
